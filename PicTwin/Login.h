@@ -1,5 +1,18 @@
 #ifndef LOGIN_H
 #define LOGIN_H
+#include <QHBoxLayout>
+#include <QVBoxLayout>
+#include <QDialog>
+#include <QLinearGradient>
+#include <QPushButton>
+#include <QLineEdit>
+#include <QLabel>
+#include <QWidget>
+#include <QPainter>
+#include <QPainterPath>
+
+
+
 
 class LoginForm : public QDialog{
 	Q_OBJECT
