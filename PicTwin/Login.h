@@ -49,6 +49,21 @@ public:
 
 
 };
+class LoginPage :public QWidget {
+	Q_OBJECT
+public:
+	LoginPage(QWidget* parent = nullptr);
+	~LoginPage();
+
+	QLinearGradient Gradient;
+	QPen pen;
+	QLabel* statustlabel;
+	QVBoxLayout* Layout;
+	void setSignupsuccesful();
+	void paintEvent(QPaintEvent* event)override;
+
+
+};
 
 #endif // !LOGIN_H
 
