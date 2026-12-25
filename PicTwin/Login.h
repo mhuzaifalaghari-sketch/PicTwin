@@ -7,9 +7,12 @@
 #include <QPushButton>
 #include <QLineEdit>
 #include <QLabel>
+#include <QSettings>
+#include <QString>
 #include <QWidget>
 #include <QPainter>
 #include <QPainterPath>
+
 
 
 
@@ -21,18 +24,19 @@ signals:
 	void checkLoginsuccesful();
 
 public:
+	QWidget* widgets;
 	QLineEdit* username;
 	QLineEdit* password;
 
 	QPushButton* login;
 	QPushButton* signup;
-
+	QFrame* card;
 	QLabel* NOAccoutn;
 	QLabel* loginNotsuccesful;
 
 	QVBoxLayout* LayoutForm;
 
-//	bool login = false;
+	QVBoxLayout* cardLayout;
 
 	LoginForm(QWidget* parent = nullptr);
 	~LoginForm();
@@ -41,7 +45,8 @@ public:
 
 	
 
-
+	QString lineEditQSS();
+	QString pushButtonQSS();
 	QString Getusername;
 	QString GetPassword;
 
@@ -65,5 +70,5 @@ public:
 
 };
 
-#endif // !LOGIN_H
+#endif 
 
